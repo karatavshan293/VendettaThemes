@@ -11,7 +11,7 @@ You need **[Vendetta](https://github.com/vendetta-mod/Vendetta#installing)** ins
 Copy the raw link for the desired theme and paste it in `Settings -> Vendetta -> Themes -> Plus Sign` to install the theme.
 
 ## PurpDark & PurpLight
-Raw link: https://raw.githubusercontent.com/vorlie/VendettaThemes/main/Purpdark/Purpdark_v2.json
+Raw link: https://raw.githubusercontent.com/vorlie/VendettaThemes/illust_148612917_20261203_100810.png
 
 ### Preview:
 
