@@ -16,7 +16,7 @@ Raw link: https://raw.githubusercontent.com/vorlie/VendettaThemes/main/Purpdark/
 ### Preview:
 
 Dark:
-illust_148612917_20261203_100810.jpg/uploads
+https://github.com/vendetta-mod/Vendetta#installing/illust_148612917_20261203_100810.png
 
 
 ## PurpAMOLED
