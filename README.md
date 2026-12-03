@@ -36,7 +36,7 @@ Raw link: https://raw.githubusercontent.com/vorlie/VendettaThemes/main/BlueVen/B
 ## PurpDark with Background
 Light theme not supported.
 
-Raw link: https://raw.githubusercontent.com/vorlie/VendettaThemes/main/Purpdark/PurpDark_BG/Purpdark_v3.json
+Raw link: https://raw.githubusercontent.com/vorlie/VendettaThemes/main/Purpdark/illust_148612917_20261203_100810.png
 
 ### Preview
 
