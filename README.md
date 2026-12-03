@@ -19,7 +19,7 @@ Dark:
 ![](https://us-east-1.tixte.net/uploads/i.vorlie.pl/preview.jpg)
 
 Light:
-![](https://us-east-1.tixte.net/uploads/i.vorlie.pl/light_preview.jpg)
+https://cdn.discordapp.com/attachments/831151156759363624/1577945042977562714/illust_148612917_20261203_100810.jpg?ex=6b126757&is=6b1115d7&hm=01ed0969e0f52af53c01e275738a778ebac664a983a4f266ca31949520cf1cc9&
 
 
 ## PurpAMOLED
